@@ -1,1 +1,1 @@
-# Welcome to the  Wiki!\n\nThis Wiki provides detailed documentation for the  command-line interface (CLI) tool.
+# Welcome to the  Wiki!\n\nThis Wiki provides detailed documentation for the  command-line interface (CLI) tool.\n\n## Getting Started\nSee the [Installation](Installation) page for how to set up .\nSee the [Commands](Commands) page for a list of available commands.

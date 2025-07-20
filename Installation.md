@@ -1,1 +1,69 @@
-# Installation Guide\n\nThis guide will help you get  up and running on your system.\n\n## Prerequisites\n\n*   Python 3.9+ (recommended)\n*   A GitHub account\n*   A GitHub Personal Access Token (PAT) with  scope (for creating repositories and fetching commit data). You can generate one [here](https://github.com/settings/tokens/new).\n\n## Steps\n\n1.  **Clone the  repository:**\n    \n\n2.  **Install Poetry (if you haven't already):**\n    Poetry is used for dependency management during development.\n    \n\n3.  **Install project dependencies:**\n    \n\n4.  **Configure  with your GitHub credentials:**\n    This step is crucial for  to interact with your GitHub account.\n    \n    Follow the prompts to enter your GitHub username and PAT.\n\n## Running \n\nDuring development, always run  commands using  to ensure it uses the correct isolated environment:\n\n\n\nFor example:\n\n\n\n
+# Installation Guide\n\nThis guide will help you get pm up and running on your system.\n\n## Prerequisites\n\n*   Python 3.9+ (recommended)\n*   A GitHub account\n*   A GitHub Personal Access Token (PAT) with  scope (for creating repositories and fetching commit data). You can generate one [here](https://github.com/settings/tokens/new).\n\n## Steps\n\n### For Developers (using Poetry)\n\n1.  **Clone the pm repository:**\n    \n\n2.  **Install Poetry (if you haven't already):**\n    Poetry is used for dependency management during development.\n    \n\n3.  **Install project dependencies:**\n    \n\n4.  **Configure pm with your GitHub credentials:**\n    This step is crucial for pm to interact with your GitHub account.\n    \n    Follow the prompts to enter your GitHub username and PAT.\n\n### For Users (via pip from GitHub Release)\n\nOnce a release is available, you can install pm directly using 
+Usage:   
+  pip <command> [options]
+
+Commands:
+  install                     Install packages.
+  download                    Download packages.
+  uninstall                   Uninstall packages.
+  freeze                      Output installed packages in requirements format.
+  list                        List installed packages.
+  show                        Show information about installed packages.
+  check                       Verify installed packages have compatible dependencies.
+  config                      Manage local and global configuration.
+  search                      Search PyPI for packages.
+  cache                       Inspect and manage pip's wheel cache.
+  index                       Inspect information available from package indexes.
+  wheel                       Build wheels from your requirements.
+  hash                        Compute hashes of package archives.
+  completion                  A helper command used for command completion.
+  debug                       Show information useful for debugging.
+  help                        Show help for commands.
+
+General Options:
+  -h, --help                  Show help.
+  --debug                     Let unhandled exceptions propagate outside the
+                              main subroutine, instead of logging them to
+                              stderr.
+  --isolated                  Run pip in an isolated mode, ignoring
+                              environment variables and user configuration.
+  --require-virtualenv        Allow pip to only run in a virtual environment;
+                              exit with an error otherwise.
+  -v, --verbose               Give more output. Option is additive, and can be
+                              used up to 3 times.
+  -V, --version               Show version and exit.
+  -q, --quiet                 Give less output. Option is additive, and can be
+                              used up to 3 times (corresponding to WARNING,
+                              ERROR, and CRITICAL logging levels).
+  --log <path>                Path to a verbose appending log.
+  --no-input                  Disable prompting for input.
+  --proxy <proxy>             Specify a proxy in the form
+                              [user:passwd@]proxy.server:port.
+  --retries <retries>         Maximum number of retries each connection should
+                              attempt (default 5 times).
+  --timeout <sec>             Set the socket timeout (default 15 seconds).
+  --exists-action <action>    Default action when a path already exists:
+                              (s)witch, (i)gnore, (w)ipe, (b)ackup, (a)bort.
+  --trusted-host <hostname>   Mark this host or host:port pair as trusted,
+                              even though it does not have valid or any HTTPS.
+  --cert <path>               Path to PEM-encoded CA certificate bundle. If
+                              provided, overrides the default. See 'SSL
+                              Certificate Verification' in pip documentation
+                              for more information.
+  --client-cert <path>        Path to SSL client certificate, a single file
+                              containing the private key and the certificate
+                              in PEM format.
+  --cache-dir <dir>           Store the cache data in <dir>.
+  --no-cache-dir              Disable the cache.
+  --disable-pip-version-check
+                              Don't periodically check PyPI to determine
+                              whether a new version of pip is available for
+                              download. Implied with --no-index.
+  --no-color                  Suppress colored output.
+  --no-python-version-warning
+                              Silence deprecation warnings for upcoming
+                              unsupported Pythons.
+  --use-feature <feature>     Enable new functionality, that may be backward
+                              incompatible.
+  --use-deprecated <feature>  Enable deprecated functionality, that will be
+                              removed in the future..\n\n1.  **Install pm:**\n    \n\n2.  **Configure pm:**\n    After installation, run the configuration script:\n    \n    Follow the prompts to enter your GitHub username and PAT.\n\n
